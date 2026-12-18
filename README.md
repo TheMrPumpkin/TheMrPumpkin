@@ -1,22 +1,97 @@
-# 💫 About Me:
-I'm currently learning Graphics <br>Engineering and working <br>with OpenGL
+<div align="center">
 
+# 🎨 Hyprland Rice Replication
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/https://discord.gg/HsTvrFF3kX) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/MrPumpkin5299) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@UCCFen9V0ONdiJQpeMXzQ_fA) 
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
+![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&logo=hyprland&logoColor=black)
+![HyDE](https://img.shields.io/badge/HyDE-installed-89B4FA?style=for-the-badge)
+![Catppuccin](https://img.shields.io/badge/Catppuccin-Mocha-CBA6F7?style=for-the-badge&logo=catppuccin&logoColor=white)
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![RayLib](https://img.shields.io/badge/RAYLIB-FFFFFF?style=for-the-badge&logo=raylib&logoColor=black) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![Godot Engine](https://img.shields.io/badge/GODOT-%23FFFFFF.svg?style=for-the-badge&logo=godot-engine)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=TheMrPumpkin&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=TheMrPumpkin&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=TheMrPumpkin&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+**Recreate the desktop from the reference video on top of my existing HyDE setup.**
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=TheMrPumpkin&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=TheMrPumpkin&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+> [!IMPORTANT]
+> **HyDE is ALREADY installed and working on my machine.**
+> Do **not** install, reinstall, update or re-run the HyDE installer (`~/HyDE/Scripts/install.sh` or anything similar). Build on top of the existing setup.
+
+## 🎯 Goal
+
+Make my current Hyprland desktop look like the one in the video below: **HyDE + Catppuccin Mocha** with extra customization by *Prawn Balls*.
+
+## 🔗 References
+
+| Resource | Link |
+|---|---|
+| 🎬 Video | https://www.youtube.com/watch?v=9Xy_fguGDNg |
+| 🖼️ Thumbnail | https://i.ytimg.com/vi/9Xy_fguGDNg/maxresdefault.jpg |
+| 📦 His dotfiles | https://github.com/PrawnBalls/dotfiles |
+| 🧩 HyDE (already installed, reference only) | https://github.com/HyDE-Project/HyDE |
+
+### 📸 Reference screenshots (download and study these first)
+
+| Component | URL |
+|---|---|
+| Desktop | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Desktop.png |
+| Cava + rmpc | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Cava-and-rmpc-Music-Player.png |
+| Kitty + fastfetch | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Kitty-Terminal.png |
+| Lockscreen | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Lockscreen.png |
+| Logout menu | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Logout-shutdown-Options.png |
+| Theme select | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Theme-Select.png |
+| Wallpaper select | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Wallpaper-Select.png |
+| Neovim / LazyVim | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Lazyvim.png |
+
+> I attached a screenshot of my current desktop. If any URL above can't be fetched, tell me and I'll attach the image.
+
+## 🖥️ Current State
+
+- **OS / WM:** Arch Linux, Hyprland, HyDE already installed
+- **Bar:** Waybar with floating pill modules
+  - Left: CPU / RAM, clock
+  - Center: workspaces 1–4
+  - Right: audio / wifi / mic / network status, tray (Steam, Discord), power button
+- **Wallpaper:** Dark Souls style artwork. **Keep it.**
+- **Colors:** do not yet match Catppuccin Mocha
+
+## ✨ Target
+
+Match the video across all of these:
+
+- [ ] Catppuccin Mocha colors everywhere
+- [ ] Waybar layout and styling (his version)
+- [ ] Kitty / Alacritty
+- [ ] Cava and Fastfetch
+- [ ] Rofi and menus
+- [ ] Lockscreen and logout menu
+- [ ] *(Optional, ask me first)* Neovim / LazyVim, rmpc / ncmpcpp
+
+## 🛠️ Workflow
+
+1. **Back up first**
+   ```bash
+   cp -r ~/.config ~/.config.backup-$(date +%F)
+   ```
+2. **Skip all HyDE installation steps.** Start from his customization layer: clone `https://github.com/PrawnBalls/dotfiles` to `~/dotfiles`, then **read** `install.sh` and the folder structure before running anything. Tell me what it would overwrite.
+3. **Do not blindly run `install.sh`.** Compare his configs with mine in `~/.config` (waybar, hypr, kitty, alacritty, cava, fastfetch, rofi, zsh/bash, gammastep, nvim). Copy only what is needed for the look, **one component at a time**.
+4. **Apply the theme through HyDE's existing theme system** (theme select, `Super+Shift+T` by default) instead of hard-coding colors. Keep my wallpaper.
+5. **Stay in scope.** Don't touch keybinds, monitor settings, input settings or anything outside the visual style, unless his Waybar modules need it. Tell me before installing any package.
+6. **Verify visually after each component:** reload it (`hyprctl reload`, restart waybar), take a screenshot with `grim`, compare against the reference and show me before / after.
+7. **Ask before anything destructive:** overwriting, deleting, installing packages.
+
+## ✅ Definition of Done
+
+- Desktop, bar, terminal and menus visually match the reference screenshots
+- My wallpaper is unchanged
+- HyDE itself was **not** reinstalled
+- The backup exists
+- You finish with a short summary of what changed and **how to roll back**
+
+---
+
+<div align="center">
+
+*Credit: HyDE Project and Prawn Balls for the original setup.*
+
+</div>
