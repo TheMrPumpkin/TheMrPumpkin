@@ -1,97 +1,97 @@
 <div align="center">
 
-# 🎨 Hyprland Rice Replication
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FF7A18,100:1a1b27&text=TheMrPumpkin&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Graphics%20Engineering%20%E2%80%A2%20OpenGL%20%E2%80%A2%20Game%20Dev&descAlignY=58&descSize=18" alt="TheMrPumpkin banner" />
 
-![Arch Linux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=archlinux&logoColor=white)
-![Hyprland](https://img.shields.io/badge/Hyprland-58E1FF?style=for-the-badge&logo=hyprland&logoColor=black)
-![HyDE](https://img.shields.io/badge/HyDE-installed-89B4FA?style=for-the-badge)
-![Catppuccin](https://img.shields.io/badge/Catppuccin-Mocha-CBA6F7?style=for-the-badge&logo=catppuccin&logoColor=white)
+<a href="https://github.com/TheMrPumpkin">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=FF7A18&center=true&vCenter=true&width=620&lines=Learning+Graphics+Engineering;Building+things+with+OpenGL;C%2B%2B+%7C+C+%7C+raylib+%7C+Godot" alt="Typing SVG" />
+</a>
 
-**Recreate the desktop from the reference video on top of my existing HyDE setup.**
+<br/>
+
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/HsTvrFF3kX)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/MrPumpkin5299)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/channel/UCCFen9V0ONdiJQpeMXzQ_fA)
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://itch.io)
 
 </div>
 
 ---
 
-> [!IMPORTANT]
-> **HyDE is ALREADY installed and working on my machine.**
-> Do **not** install, reinstall, update or re-run the HyDE installer (`~/HyDE/Scripts/install.sh` or anything similar). Build on top of the existing setup.
+## 👋 About Me
 
-## 🎯 Goal
+I'm a developer currently diving into **Graphics Engineering**, working mostly with **OpenGL**. I enjoy understanding how pixels actually get to the screen, from the rendering pipeline to shaders, and turning that into small games and tools.
 
-Make my current Hyprland desktop look like the one in the video below: **HyDE + Catppuccin Mocha** with extra customization by *Prawn Balls*.
+- 🔭 **Currently learning:** modern OpenGL and real-time rendering
+- 🛠️ **Building with:** C++, C, raylib, CMake and Godot
+- 🎨 **Art tooling:** Krita
+- 🎃 **Fun fact:** yes, I really do like pumpkins
 
-## 🔗 References
+---
 
-| Resource | Link |
-|---|---|
-| 🎬 Video | https://www.youtube.com/watch?v=9Xy_fguGDNg |
-| 🖼️ Thumbnail | https://i.ytimg.com/vi/9Xy_fguGDNg/maxresdefault.jpg |
-| 📦 His dotfiles | https://github.com/PrawnBalls/dotfiles |
-| 🧩 HyDE (already installed, reference only) | https://github.com/HyDE-Project/HyDE |
+## 💻 Tech Stack
 
-### 📸 Reference screenshots (download and study these first)
+<div align="center">
 
-| Component | URL |
-|---|---|
-| Desktop | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Desktop.png |
-| Cava + rmpc | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Cava-and-rmpc-Music-Player.png |
-| Kitty + fastfetch | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Kitty-Terminal.png |
-| Lockscreen | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Lockscreen.png |
-| Logout menu | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Logout-shutdown-Options.png |
-| Theme select | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Theme-Select.png |
-| Wallpaper select | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Wallpaper-Select.png |
-| Neovim / LazyVim | https://github.com/PrawnBalls/dotfiles/raw/main/screenshots/Lazyvim.png |
+**Languages**
 
-> I attached a screenshot of my current desktop. If any URL above can't be fetched, tell me and I'll attach the image.
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 
-## 🖥️ Current State
+**Graphics & Engines**
 
-- **OS / WM:** Arch Linux, Hyprland, HyDE already installed
-- **Bar:** Waybar with floating pill modules
-  - Left: CPU / RAM, clock
-  - Center: workspaces 1–4
-  - Right: audio / wifi / mic / network status, tray (Steam, Discord), power button
-- **Wallpaper:** Dark Souls style artwork. **Keep it.**
-- **Colors:** do not yet match Catppuccin Mocha
+![OpenGL](https://img.shields.io/badge/OpenGL-5586A4?style=for-the-badge&logo=opengl&logoColor=white)
+![raylib](https://img.shields.io/badge/raylib-000000?style=for-the-badge&logo=raylib&logoColor=white)
+![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 
-## ✨ Target
+**Tools & Platforms**
 
-Match the video across all of these:
+![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
+![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B)
+![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)
 
-- [ ] Catppuccin Mocha colors everywhere
-- [ ] Waybar layout and styling (his version)
-- [ ] Kitty / Alacritty
-- [ ] Cava and Fastfetch
-- [ ] Rofi and menus
-- [ ] Lockscreen and logout menu
-- [ ] *(Optional, ask me first)* Neovim / LazyVim, rmpc / ncmpcpp
+</div>
 
-## 🛠️ Workflow
+---
 
-1. **Back up first**
-   ```bash
-   cp -r ~/.config ~/.config.backup-$(date +%F)
-   ```
-2. **Skip all HyDE installation steps.** Start from his customization layer: clone `https://github.com/PrawnBalls/dotfiles` to `~/dotfiles`, then **read** `install.sh` and the folder structure before running anything. Tell me what it would overwrite.
-3. **Do not blindly run `install.sh`.** Compare his configs with mine in `~/.config` (waybar, hypr, kitty, alacritty, cava, fastfetch, rofi, zsh/bash, gammastep, nvim). Copy only what is needed for the look, **one component at a time**.
-4. **Apply the theme through HyDE's existing theme system** (theme select, `Super+Shift+T` by default) instead of hard-coding colors. Keep my wallpaper.
-5. **Stay in scope.** Don't touch keybinds, monitor settings, input settings or anything outside the visual style, unless his Waybar modules need it. Tell me before installing any package.
-6. **Verify visually after each component:** reload it (`hyprctl reload`, restart waybar), take a screenshot with `grim`, compare against the reference and show me before / after.
-7. **Ask before anything destructive:** overwriting, deleting, installing packages.
+## 📊 GitHub Stats
 
-## ✅ Definition of Done
+<div align="center">
 
-- Desktop, bar, terminal and menus visually match the reference screenshots
-- My wallpaper is unchanged
-- HyDE itself was **not** reinstalled
-- The backup exists
-- You finish with a short summary of what changed and **how to roll back**
+<img height="170" alt="GitHub stats" src="https://github-readme-stats.shion.dev/api?username=TheMrPumpkin&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=false&show_icons=true" />
+<img height="170" alt="Top languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=TheMrPumpkin&theme=tokyonight&hide_border=true&layout=compact" />
+
+<br/><br/>
+
+<img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=TheMrPumpkin&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🏆 Trophies
+
+<div align="center">
+
+[![trophies](https://github-profile-trophy.vercel.app/?username=TheMrPumpkin&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+---
+
+## 🔝 Top Contributed Repos
+
+<div align="center">
+
+<img alt="Top contributed repos" src="https://github-contributor-stats.vercel.app/api?username=TheMrPumpkin&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
+
+</div>
 
 ---
 
 <div align="center">
 
-*Credit: HyDE Project and Prawn Balls for the original setup.*
+**Thanks for stopping by! If you like what you see, drop a ⭐ on a repo.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&color=0:1a1b27,100:FF7A18&section=footer" alt="footer" />
 
 </div>
