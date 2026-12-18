@@ -53,6 +53,50 @@ I'm a developer currently diving into **Graphics Engineering**, working mostly w
 
 ---
 
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/TheMrPumpkin/GL_world">
+  <img width="48%" alt="GL_world" src="https://github-readme-stats.shion.dev/api/pin/?username=TheMrPumpkin&repo=GL_world&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/TheMrPumpkin/openGL_camera">
+  <img width="48%" alt="openGL_camera" src="https://github-readme-stats.shion.dev/api/pin/?username=TheMrPumpkin&repo=openGL_camera&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/TheMrPumpkin/platform2d">
+  <img width="48%" alt="platform2d" src="https://github-readme-stats.shion.dev/api/pin/?username=TheMrPumpkin&repo=platform2d&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/TheMrPumpkin/coin-collect-c-on-raylib2d">
+  <img width="48%" alt="coin-collect-c-on-raylib2d" src="https://github-readme-stats.shion.dev/api/pin/?username=TheMrPumpkin&repo=coin-collect-c-on-raylib2d&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/TheMrPumpkin/Escape-the-rooms">
+  <img width="48%" alt="Escape-the-rooms" src="https://github-readme-stats.shion.dev/api/pin/?username=TheMrPumpkin&repo=Escape-the-rooms&theme=tokyonight&hide_border=true" />
+</a>
+<a href="https://github.com/TheMrPumpkin/Planker-main">
+  <img width="48%" alt="Planker-main" src="https://github-readme-stats.shion.dev/api/pin/?username=TheMrPumpkin&repo=Planker-main&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+---
+
+## 🏅 Highlights
+
+<div align="center">
+
+![Followers](https://img.shields.io/github/followers/TheMrPumpkin?style=for-the-badge&logo=github&color=FF7A18&labelColor=1a1b27)
+![Stars](https://img.shields.io/github/stars/TheMrPumpkin/GL_world?style=for-the-badge&logo=github&color=FF7A18&labelColor=1a1b27&label=GL_world%20stars)
+![Last commit](https://img.shields.io/github/last-commit/TheMrPumpkin/GL_world?style=for-the-badge&logo=git&color=FF7A18&labelColor=1a1b27&label=GL_world%20last%20commit)
+![License](https://img.shields.io/github/license/TheMrPumpkin/GL_world?style=for-the-badge&color=FF7A18&labelColor=1a1b27)
+
+**🔨 Currently building:** a 3D terrain generator in OpenGL ([GL_world](https://github.com/TheMrPumpkin/GL_world))
+
+</div>
+
+---
+
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -63,26 +107,6 @@ I'm a developer currently diving into **Graphics Engineering**, working mostly w
 <br/><br/>
 
 <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=TheMrPumpkin&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-[![trophies](https://github-profile-trophy.vercel.app/?username=TheMrPumpkin&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-## 🔝 Top Contributed Repos
-
-<div align="center">
-
-<img alt="Top contributed repos" src="https://github-contributor-stats.vercel.app/api?username=TheMrPumpkin&limit=5&theme=tokyonight&combine_all_yearly_contributions=true" />
 
 </div>
 
