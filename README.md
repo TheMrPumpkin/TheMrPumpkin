@@ -91,7 +91,6 @@ I'm a developer currently diving into **Graphics Engineering**, working mostly w
 ![Last commit](https://img.shields.io/github/last-commit/TheMrPumpkin/GL_world?style=for-the-badge&logo=git&color=FF7A18&labelColor=1a1b27&label=GL_world%20last%20commit)
 ![License](https://img.shields.io/github/license/TheMrPumpkin/GL_world?style=for-the-badge&color=FF7A18&labelColor=1a1b27)
 
-**🔨 Currently building:** a 3D terrain generator in OpenGL ([GL_world](https://github.com/TheMrPumpkin/GL_world))
 
 </div>
 
